@@ -1,0 +1,102 @@
+img {
+  width: 50px;
+  height: auto;
+}
+
+.wall{
+  text-align: center;
+  background-color: hsla(165, 100%, 50%, 0.5);
+  color: #000000;
+  border: 2px solid crimson;
+  margin: 12px;
+  display: inline-block;
+  object-fit: fill;
+}
+.card8{
+ object-fit: fill;
+text-align:center;
+vertical-align:top;
+background: radial-gradient(circle, #a78d0bc5 0%, #861308ba 100%);
+color: #000000;
+border: 2px solid #000000;
+margin: 10px;
+display: inline-block;
+vertical-align: top;
+height: 290px;
+ } 
+
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-image:url(https://cdn.wallpapersafari.com/61/75/hlCN3M.jpg) ;
+  margin: auto;
+  padding: 20px;
+  font-style: italic;
+  background-size: 70%;
+  background-repeat: no-repeat;
+  background-position-x: center; 
+  background-attachment: fixed;
+  background-position-y:center ;
+}
+.causa{
+font-family: "cousin", monospace;
+font-weight:400 ;
+font-style: italic;
+width: 70em;
+height: 2em;
+padding-block: 2.8em;
+color: #f7c600;
+background-color: #420249;
+}
+
+body {
+  background-color: #0636699d; 
+  color: #ffffff;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #f7c600; 
+  text-shadow: 2px 2px #836024;
+  margin-bottom: 30px;
+  
+}
+
+.galeria {
+  text-align: center;
+  font-size: 0;
+  height: 500vh;
+
+width:50vw;
+}
+
+.imagen {
+  display: inline-block;  
+  width: 15%;
+  margin: 1%;
+  background-color: #073000bd; 
+  border: 2px solid #000000; 
+  border-radius: 10px;
+  padding: 10px;
+  vertical-align: top;
+  box-shadow: 0 0 10px #e600ff; 
+  box-sizing: border-box;
+  }
+
+.imagen img {
+  width: 110px;
+  height: 300px;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 7px solid #e2e2e2ab;
+  object-fit:fill; 
+}
+
+.imagen p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #f70000b4; 
+}
+
